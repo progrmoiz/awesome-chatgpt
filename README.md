@@ -139,6 +139,7 @@ Source: https://andrewmayneblog.wordpress.com/2022/11/30/collaborative-creative-
 - [Twitter bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot)
 - [ChatGPT directly integrated into Google Docs](https://twitter.com/cesarhuret/status/1599602487102562304)
 - [ChatGPT for Mac](https://github.com/vincelwt/chatgpt-mac)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Ideas
 - ChatGPT widget for Windows/MacOS
